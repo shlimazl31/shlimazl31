@@ -27,10 +27,10 @@ Full-stack developer from Türkiye. I build fast, no-nonsense web apps — and I
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shlimazl31&show_icons=true&hide_border=true&bg_color=0a0118&title_color=ff2d95&icon_color=00f0ff&text_color=f5f0ff&ring_color=eaff00&border_radius=8" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shlimazl31&layout=compact&hide_border=true&bg_color=0a0118&title_color=ff2d95&text_color=f5f0ff&border_radius=8" alt="Top languages" />
+<img src="./stats.svg" alt="GitHub stats" />
+<img height="220" src="https://streak-stats.demolab.com?user=shlimazl31&hide_border=true&background=0a0118&ring=ff2d95&fire=eaff00&currStreakLabel=00f0ff&currStreakNum=f5f0ff&sideLabels=f5f0ff&sideNums=f5f0ff&dates=8b8b9e&border_radius=8" alt="Streak" />
 
-<img src="https://streak-stats.demolab.com?user=shlimazl31&hide_border=true&background=0a0118&ring=ff2d95&fire=eaff00&currStreakLabel=00f0ff&currStreakNum=f5f0ff&sideLabels=f5f0ff&sideNums=f5f0ff&dates=8b8b9e&border_radius=8" alt="Streak" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shlimazl31&bg_color=0a0118&color=00f0ff&line=ff2d95&point=eaff00&area=true&area_color=7b2ff7&hide_border=true&radius=8" alt="Activity graph" />
 
 </div>
 
