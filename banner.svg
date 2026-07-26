@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Semih Bulut — Full-Stack Developer">
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaff00"/>
+      <stop offset="0.55" stop-color="#ff2d95"/>
+      <stop offset="1" stop-color="#7b2ff7"/>
+    </linearGradient>
+    <mask id="stripes">
+      <rect width="1200" height="320" fill="#fff"/>
+      <g fill="#000">
+        <rect x="430" y="200" width="340" height="5"/>
+        <rect x="430" y="216" width="340" height="7"/>
+        <rect x="430" y="234" width="340" height="9"/>
+        <rect x="430" y="254" width="340" height="11"/>
+        <rect x="430" y="276" width="340" height="13"/>
+      </g>
+    </mask>
+    <style>
+      text { font-family: 'Arial Black', 'Segoe UI', Arial, sans-serif; font-weight: 900; letter-spacing: 2px; }
+      .mono { font-family: Consolas, 'Courier New', monospace; font-weight: 700; letter-spacing: 6px; }
+      .blink { animation: blink 1s step-start infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .tw1 { animation: tw 2.2s ease-in-out infinite; }
+      .tw2 { animation: tw 3.1s ease-in-out 0.6s infinite; }
+      .tw3 { animation: tw 2.6s ease-in-out 1.3s infinite; }
+      @keyframes tw { 0%, 100% { opacity: 0.15; } 50% { opacity: 0.95; } }
+      .drift { animation: drift 7s ease-in-out infinite alternate; }
+      @keyframes drift { from { transform: translateY(0px); } to { transform: translateY(6px); } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="#0a0118"/>
+
+  <!-- yıldızlar -->
+  <g>
+    <rect class="tw1" x="90" y="45" width="4" height="4" fill="#00f0ff"/>
+    <rect class="tw2" x="210" y="110" width="3" height="3" fill="#f5f0ff"/>
+    <rect class="tw3" x="330" y="60" width="4" height="4" fill="#ff2d95"/>
+    <rect class="tw2" x="150" y="200" width="3" height="3" fill="#eaff00"/>
+    <rect class="tw1" x="880" y="70" width="4" height="4" fill="#f5f0ff"/>
+    <rect class="tw3" x="990" y="140" width="3" height="3" fill="#00f0ff"/>
+    <rect class="tw1" x="1100" y="55" width="4" height="4" fill="#ff2d95"/>
+    <rect class="tw2" x="1040" y="220" width="3" height="3" fill="#eaff00"/>
+    <rect class="tw3" x="60" y="150" width="3" height="3" fill="#7b2ff7"/>
+    <rect class="tw1" x="760" y="35" width="3" height="3" fill="#eaff00"/>
+    <rect class="tw2" x="420" y="30" width="3" height="3" fill="#00f0ff"/>
+  </g>
+
+  <!-- retro güneş -->
+  <g class="drift">
+    <circle cx="600" cy="210" r="118" fill="url(#sun)" mask="url(#stripes)" opacity="0.92"/>
+  </g>
+
+  <!-- perspektif grid -->
+  <g stroke="#ff2d95" stroke-width="1.5" opacity="0.55">
+    <line x1="600" y1="252" x2="-80" y2="320"/>
+    <line x1="600" y1="252" x2="180" y2="320"/>
+    <line x1="600" y1="252" x2="420" y2="320"/>
+    <line x1="600" y1="252" x2="600" y2="320"/>
+    <line x1="600" y1="252" x2="780" y2="320"/>
+    <line x1="600" y1="252" x2="1020" y2="320"/>
+    <line x1="600" y1="252" x2="1280" y2="320"/>
+  </g>
+  <g stroke="#00f0ff" stroke-width="1" opacity="0.4">
+    <line x1="0" y1="262" x2="1200" y2="262"/>
+    <line x1="0" y1="276" x2="1200" y2="276"/>
+    <line x1="0" y1="294" x2="1200" y2="294"/>
+    <line x1="0" y1="314" x2="1200" y2="314"/>
+  </g>
+
+  <!-- isim: glitch gölgeli -->
+  <text x="604" y="142" font-size="64" text-anchor="middle" fill="#ff2d95">SEMIH BULUT</text>
+  <text x="596" y="134" font-size="64" text-anchor="middle" fill="#00f0ff">SEMIH BULUT</text>
+  <text x="600" y="138" font-size="64" text-anchor="middle" fill="#f5f0ff">SEMIH BULUT</text>
+
+  <!-- alt başlık -->
+  <text x="600" y="182" font-size="21" text-anchor="middle" class="mono" fill="#eaff00">FULL-STACK DEVELOPER<tspan class="blink">_</tspan></text>
+</svg>
